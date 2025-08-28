@@ -1,0 +1,583 @@
+    * {
+        margin: 0px;
+    }
+
+    /* header style */
+    header .header-container {
+        background-color: black;
+        color: white;
+        width: 97.4%;
+        height: 15px;
+        font-size: medium;
+        padding: 20px;
+
+    }
+
+    header .header-container .contact_head .count {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+        justify-content: space-between;
+    }
+
+    header .header-container a {
+        color: white;
+        text-decoration: none;
+        font-family: 'Merriweather Sans', sans-serif;
+    }
+
+    header .header-container i {
+        color: #ff8000;
+    }
+
+    /* ####################################################################################### */
+    /* nav style */
+    .header_nav {
+        background-color: #d1e3ff;
+    }
+
+    nav li {
+        display: inline;
+    }
+
+    nav li a {
+        text-decoration: none;
+        font-family: 'Merriweather Sans', sans-serif;
+        color: #000;
+        padding: 20px;
+    }
+
+    nav li a:hover,
+    .nav-link1 {
+        color: #0355cc;
+
+    }
+
+    nav ul {
+        list-style-type: none;
+        margin-left: 1030px;
+
+    }
+
+    nav ul li a {
+        padding: 10px 20px;
+        color: #000;
+        text-align: center
+    }
+
+    .navbar-brand {
+        padding: 50px;
+        font-weight: 700;
+        font-family: 'Merriweather Sans', sans-serif;
+        text-decoration: none;
+        font-size: 1.25rem;
+    }
+
+    .navbar-brand span {
+        color: #0355cc;
+        text-transform: uppercase;
+        padding: auto;
+    }
+
+    /* ####################################################################################### */
+    /* slider style */
+    .main,
+    .profe {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px;
+        background-color: #d1e3ff;
+    }
+
+    .info {
+        max-width: 50%;
+        padding-left: 150px;
+    }
+
+    .main img {
+        padding-right: 150px;
+    }
+
+    h1 {
+        color: #004bba;
+        font-size: 36px;
+        margin-bottom: 20px;
+        font-family: 'Merriweather Sans', sans-serif;
+    }
+
+    p {
+        color: #333;
+        font-size: 16px;
+        line-height: 1.6;
+        margin-bottom: 30px;
+        font-family: 'Merriweather Sans', sans-serif;
+    }
+
+    .contact {
+        padding: 13px 40px;
+        background-color: #ff8000;
+        border-radius: 5px;
+        border-color: #ff8000;
+        color: white;
+        font-size: 16px;
+    }
+
+    .contact:hover {
+        color: #ff8000;
+        background-color: #d1e3ff;
+        border-color: #ff8000;
+    }
+
+    /* ####################################################################################### */
+    /* contaner style */
+    .container {
+        -webkit-transform: translateY(-50%);
+        transform: translateY(-50%);
+        padding-left: 190px;
+    }
+
+    .container img {
+        width: 30%;
+        padding-top: 30px;
+    }
+
+    .container h3 {
+        font-family: 'Merriweather Sans', sans-serif;
+        font-size: 20px;
+        font-weight: lighter;
+    }
+
+    .container {
+        display: flex;
+        text-align: center;
+        z-index: 1;
+        margin: auto;
+        width: 100%;
+    }
+
+    .container>div {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .repair_container,
+    .improve_container,
+    .maintain_container {
+        width: 320px;
+        height: 185px;
+        -webkit-box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
+        box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
+        background-color: white;
+    }
+
+    .repair_container:hover,
+    .improve_container,
+    .maintain_container:hover {
+        background-color: #ff8a1d;
+        color: white;
+    }
+
+    /* ####################################################################################### */
+    /* about style */
+    .about h1 {
+        color: black;
+    }
+
+    .about {
+        font-family: 'Merriweather Sans', sans-serif;
+        z-index: -1;
+    }
+
+    .about {
+        display: flex;
+        align-items: center;
+    }
+
+    .about>div {
+        margin: 20px;
+        padding: 40px;
+    }
+
+    .read,
+    .view {
+        padding: 13px 40px;
+        background-color: #004bba;
+        color: white;
+        border-radius: 3px;
+        font-size: 16px;
+        width: 35%;
+        height: 50px;
+        font-family: 'Merriweather Sans', sans-serif;
+        margin-top: 20px;
+        border-color: #004bba;
+        font-weight: 500;
+    }
+
+    .read:hover,
+    .view:hover {
+        color: #004bba;
+        background-color: white;
+        border-color: #004bba;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    /* ####################################################################################### */
+    /* servies style */
+    .servies h1 {
+        color: #000;
+        font-family: 'Merriweather Sans', sans-serif;
+        margin: 100px 0px 70px 430px;
+        padding-left: 0px;
+    }
+
+    .servies {
+        padding-left: 200px;
+    }
+
+    .box img {
+        width: 30%;
+
+    }
+
+    .box h5 {
+        font-family: Lato, sans-serif;
+        font-size: 20px;
+        font-weight: lighter;
+        font-weight: 500;
+    }
+
+    .box {
+        height: 200px;
+        width: 320px;
+        -webkit-box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
+        box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
+        background-color: white;
+        line-height: 1.5;
+    }
+
+    .box:hover,
+    .box p:hover {
+        background-color: #ff8a1d;
+        color: white;
+    }
+
+    .box_servies {
+        display: flex;
+        text-align: center;
+        margin: auto;
+        width: 100%;
+    }
+
+    .box_servies>div {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .view {
+        width: 14%;
+        padding: 0px;
+        margin: 40px 500px 40px 480px;
+    }
+
+    /* ####################################################################################### */
+    /* client style */
+    .client h1 {
+        color: #000;
+        font-family: 'Merriweather Sans', sans-serif;
+        margin: 100px 0px 70px 555px;
+        padding-left: 0px;
+
+    }
+
+    .menu_client {
+        display: flex;
+        text-align: center;
+        margin: auto;
+        width: 100%;
+        padding-left: 190px;
+    }
+
+    .menu_client>div {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    .client_N {
+        height: 240px;
+        width: 495px;
+        -webkit-box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
+        box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
+        background-color: white;
+        line-height: 1.5;
+        text-align: left;
+
+
+    }
+
+    .client_img img {
+        float: left;
+        width: 125px;
+        min-width: 125px;
+        margin-right: 15px;
+        border-radius: 100%;
+
+    }
+
+    .client_details .fa {
+        color: #fbaf5d;
+        display: inline-block;
+
+    }
+
+    .fa-quote-left {
+        font-size: 1.3rem;
+        margin-left: 310px;
+    }
+
+    .client_info h6 {
+        font-size: 1rem;
+        font-family: Lato, sans-serif;
+        font-weight: 500;
+        padding-top: 35px;
+    }
+
+    .client_text {
+        line-height: 1.5;
+        padding-bottom: 0px;
+        margin-top: 50px;
+    }
+
+    .arw {
+        width: 50px;
+        height: 50px;
+        color: white;
+        background-color: #0355cc;
+        border: none;
+        margin: 0 20px;
+        cursor: pointer;
+
+    }
+
+    .arws {
+        margin: 30px 400px 30px 660px;
+    }
+
+    /* ####################################################################################### */
+    /* login style */
+    .log h1 {
+        color: #000;
+    }
+
+    .log {
+        background-color: white;
+        padding: 30px;
+        border-radius: 10px;
+        margin: 30px;
+        width: 100%;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        width: 800px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        font-size: 16px;
+        font-family: 'Merriweather Sans', sans-serif;
+        -webkit-box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
+        box-shadow: 0 0 7px 0 rgba(0, 0, 0, .2);
+        width: 80%;
+        border: none;
+        height: 50px;
+        margin-bottom: 25px;
+        padding-left: 25px;
+    }
+
+    textarea {
+        height: 150px;
+    }
+
+    .send {
+        padding: 13px 40px;
+        background-color: #004bba;
+        color: white;
+        border-color: #004bba;
+        font-size: 16px;
+        width: 20%;
+        font-family: 'Merriweather Sans', sans-serif;
+        margin-top: 20px;
+    }
+
+    .send:hover {
+        color: #004bba;
+        background-color: white;
+        border-color: #004bba;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+    /* ####################################################################################### */
+    /* information style */
+    .information {
+        background-color: #0a0f43;
+        text-align: center;
+        color: #fff;
+    }
+
+    .information h2 {
+        margin-bottom: 20px;
+        font-family: 'Merriweather Sans', sans-serif;
+        color: white;
+        text-align: center;
+        text-transform: uppercase;
+        font-weight: 700;
+        margin: 25px 25px;
+        font-size: 1.5rem;
+        padding-top: 10px;
+    }
+
+    .row {
+        display: flex;
+        text-align: center;
+        margin: auto;
+        width: 100%;
+        padding-left: 180px;
+    }
+
+    .row>div {
+        margin: 0px;
+        padding: 20px;
+    }
+
+    .information a,
+    .information i,
+    .information p {
+        text-decoration: none;
+    }
+
+    .information a i {
+        font-size: 18px;
+    }
+
+    .information a:hover {
+        color: #ff8a1d;
+    }
+
+    .info_items a {
+        position: relative;
+    }
+
+    .info_items .item {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -ms-flex-direction: column;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .info_items .item .icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 100%;
+        background-color: #fff;
+        background-repeat: no-repeat;
+        background-position: center;
+        text-align: center;
+        line-height: 80px;
+        background-color: #0355cc;
+        color: #fff;
+    }
+
+    .info_items .item .icon {
+        font-size: 24px;
+    }
+
+    .info_items .item p {
+        margin-top: 25px;
+        color: #fff;
+        margin-bottom: 0;
+        background-color: #0a0f43;
+    }
+
+    .info_items .item:hover .icon {
+        background-color: #ff8a1d;
+    }
+
+    .info_items {
+        position: relative;
+    }
+
+    .info_items::before {
+        content: "";
+        position: absolute;
+        top: 65px;
+        width: 75%;
+        height: 1px;
+        background-color: #fff;
+        left: 73%;
+        -webkit-transform: translateX(-50%);
+        transform: translateX(-50%);
+    }
+
+    .link {
+        position: relative;
+        width: 180%;
+    }
+
+    /* ####################################################################################### */
+
+    /* social style */
+    .information .social {
+        display: flex;
+        -ms-flex-direction: column;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 25px;
+    }
+
+    .information .social .box_social {
+        background-color: #fff;
+        padding: 5px 15px;
+        margin-bottom: 80px;
+    }
+
+    .information .social .box_social a {
+        color: #0355cc;
+        padding: 5px;
+
+    }
+
+    .information .social .box_social a:hover {
+        color: #ff8a1d;
+    }
+
+    /* ####################################################################################### */
+    /* footer style */
+    .footer {
+        background-color: #0a0f43;
+    }
+
+    .footer p,
+    .footer a {
+        margin: 0;
+        padding: 25px 0;
+        color: #fff;
+        text-align: center;
+    }
+
+    .footer a:hover {
+        color: white;
+    }
+
+    hr {
+        width: 85%;
+        margin: auto;
+    }
